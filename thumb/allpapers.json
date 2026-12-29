@@ -1,0 +1,209 @@
+[
+  {
+    "name": "The Daily Star",
+    "name_bangla": "ডেইলি স্টার",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "/files/dailystar.svg", 
+    "dark_logo": "/files/dailystar-dark.svg",
+    "url": "/dailystar"
+  },
+  {
+    "name": "Prothom Alo", 
+    "name_bangla": "প্রথম আলো",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/prothomalo.svg", 
+    "dark_logo": "/files/prothom-alo-dark.svg",
+    "url": "/prothomalo"
+  },
+  {
+    "name": "TBS", 
+    "name_bangla": "দি বিজনেস স্ট্যান্ডার্ড",
+    "category": "English",
+    "tags": ["english","finance"],
+    "logo": "/files/tbs.svg", 
+    "dark_logo": "/files/tbs-dark.svg",
+    "url": "/tbsnews"
+  },
+  {
+    "name": "Jugantor", 
+    "name_bangla": "যুগান্তর",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/jugantor.png", 
+    "dark_logo": "/files/jugantor-dark.png",
+    "url": "https://epaper.jugantor.com/"
+  },
+  {
+    "name": "Ittefaq", 
+    "name_bangla": "ইত্তেফাক",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "https://cdn.ittefaqbd.com/contents/themes/public/style/images/logo.svg", 
+    "dark_logo": "/files/ittefak-dark.svg",
+    "url": "https://epaper.ittefaq.com.bd/"
+  },
+  {
+    "name": "Amar Desh", 
+    "name_bangla": "আমার দেশ",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/amardesh.png", 
+    "dark_logo": "/files/amardesh-dark.svg",
+    "url": "https://eamardesh.com/"
+  },
+  {
+    "name": "Bonik Barta", 
+    "name_bangla": "বণিক বার্তা",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা", "finance"],
+    "logo": "/files/bonikbarta.png", 
+    "dark_logo": "/files/bonikbarta-dark.png",
+    "url": "/bonikbarta"
+  },
+  {
+    "name": "Naya Diganta", 
+    "name_bangla": "নয়া দিগন্ত",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/nayadiganta.png", 
+    "dark_logo": "/files/nayadiganta-dark.png",
+    "url": "https://enayadiganta.com/"
+  },
+  {
+    "name": "Janakantha", 
+    "name_bangla": "জনকণ্ঠ",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/janakantha.png", 
+    "dark_logo": "/files/janakantha-dark.svg",
+    "url": "https://epaper.dailyjanakantha.com/"
+  },
+  {
+    "name": "Share Biz", 
+    "name_bangla": "শেয়ার বিজ",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "https://sharebiz.net/wp-content/themes/jnews/assets/img/logo_mobile.png", 
+    "dark_logo": "https://sharebiz.net/wp-content/uploads/2025/07/sharebiz-logo2.png",
+    "url": "https://esharebiz.net/"
+  },
+  {
+    "name": "Samakal", 
+    "name_bangla": "সমকাল",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/samakal.png", 
+    "dark_logo": "/files/samakal-dark.svg",
+    "url": "https://epaper.samakal.com/"
+  },
+  {
+    "name": "Inqilab", 
+    "name_bangla": "ইনকিলাব",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/inqilab.png", 
+    "dark_logo": "/files/inqilab-dark.svg",
+    "url": "https://epaper.dailyinqilab.com/"
+  },
+  {
+    "name": "Kaler Kantho", 
+    "name_bangla": "কালের কণ্ঠ",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/kalerkantho.png", 
+    "dark_logo": "/files/kalerkantho-dark.svg",
+    "url": "https://www.kalerkantho.com/epaper"
+  },
+  {
+    "name": "New Age", 
+    "name_bangla": "নিউ এজ",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "https://outspoken.newagebd.com/files/uploads/1_2.png", 
+    "dark_logo": "",
+    "url": "https://epaper.newagebd.net/"
+  },
+  {
+    "name": "Daily Sun", 
+    "name_bangla": "ডেইলি সান",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "/files/dailysun-dark.png", 
+    "dark_logo": "/files/dailysun.png",
+    "url": "https://epaper.daily-sun.com/"
+  },
+  {
+    "name": "Financial Express", 
+    "name_bangla": "ফিন্যান্সিয়াল এক্সপ্রেস",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "https://epaper.thefinancialexpress.com.bd/images/logo.png", 
+    "dark_logo": "https://thefinancialexpress.com.bd/_nuxt/img/fe-logo-english-white.877ab44.png",
+    "url": "https://epaper.thefinancialexpress.com.bd/"
+  },
+  {
+    "name": "Manabzamin", 
+    "name_bangla": "মানবজমিন",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "https://mzamin.com/assets/images/logo.png", 
+    "dark_logo": "",
+    "url": "https://mzamin.com/printversion.php"
+  },
+  {
+    "name": "Sangram", 
+    "name_bangla": "সংগ্রাম",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "https://epaper.dailysangram.com/files/assets/img/main-logo.png", 
+    "dark_logo": "/files/sangram-dark.svg",
+    "url": "https://epaper.dailysangram.com/"
+  },
+  {
+    "name": "Kalbela", 
+    "name_bangla": "কালবেলা",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/kalbela.png", 
+    "dark_logo": "/files/kalbela-dark.png",
+    "url": "https://epaper.kalbela.com/"
+  },
+  {
+    "name": "Desh Rupantor", 
+    "name_bangla": "দেশ রূপান্তর",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/deshrupantor.png", 
+    "dark_logo": "/files/deshrupantor-dark.png",
+    "url": "https://epaper.deshrupantor.com/"
+  },
+  {
+    "name": "Amar Sangbad", 
+    "name_bangla": "আমার সংবাদ",
+    "category": "বাংলা",
+    "tags": ["bangla","bengali","বাংলা"],
+    "logo": "/files/amarsangbad.png", 
+    "dark_logo": "/files/amarsangbad-dark.png",
+    "url": "https://epaper.amarsangbad.com/"
+  },
+  {
+    "name": "Daily Observer", 
+    "name_bangla": "ডেইলি অবজার্ভার",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "https://www.observerbd.com/images/logo.png", 
+    "dark_logo": "",
+    "url": "https://epaper.observerbd.com/"
+  },
+  {
+    "name": "Times of Bangladesh", 
+    "name_bangla": "টাইমস অব বাংলাদেশ",
+    "category": "English",
+    "tags": ["english"],
+    "logo": "/files/timesofbd.png", 
+    "dark_logo": "/files/timesofbd-dark.png",
+    "url": "https://epaper.tob.news/"
+  }
+]
