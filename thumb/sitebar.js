@@ -2,7 +2,7 @@
    Self-contained on purpose (it injects its own CSS), so it works on every reader page. */
 (function () {
   if (document.querySelector('.ep-sitebar')) return;
-  var css = '@font-face{font-family:"EpBrand";src:url("/files/BiplobiJuly.ttf") format("truetype")}' +
+  var css = '@font-face{font-family:"EpBrand";src:url("https://raw.githubusercontent.com/mrbro01x/toffee_v3/refs/heads/main/thumb/BiplobiJuly.ttf") format("truetype")}' +
     '.ep-sitebar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 16px;' +
     'background:#fff;color:#17201d;border-bottom:1px solid #dfe5e2;font:15px/1.4 -apple-system,BlinkMacSystemFont,"July","Segoe UI",Arial,sans-serif;' +
     '-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}' +
@@ -25,7 +25,7 @@
   var bar = document.createElement('nav');
   bar.className = 'ep-sitebar';
   bar.setAttribute('aria-label', 'Site');
-  bar.innerHTML = '<a class="ep-brand" href="/"><img src="/files/logo.png" alt="" width="28" height="28"><span>আজকের পত্রিকা</span></a>' +
+  bar.innerHTML = '<a class="ep-brand" href="/"><img src="https://raw.githubusercontent.com/mrbro01x/toffee_v3/refs/heads/main/thumb/logo.png" alt="" width="28" height="28"><span>পত্রালিকা</span></a>' +
     '<span class="ep-links"><a href="/">হোম</a><a href="' + account + '">' + (loggedIn ? 'অ্যাকাউন্ট' : 'লগইন') + '</a></span>';
   document.body.insertBefore(bar, document.body.firstChild);
 })();
